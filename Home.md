@@ -19,8 +19,16 @@ A parameter is a placeholder for an argument, and an argument is variable inform
 
 is saying that the command expects a parameter called param and we are passing the string "text" to that parameter. Parameters may require specific types (e.g. a positive integer, a decimal value, true/false, etc) that will be described in this wiki for the specific parameter. Parameters by default accept only one argument, the next word encountered. If you need to pass text with spaces as an argument it must be encased in quotes, e.g. `!intent command param:"some argument with spaces"`.
 
-## Bug Reporting
+# FAQ
+
+## How do I report a bug?
 If you find a bug feel free to [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository. Please include enough information to reproduce the bug.
 
-## Feature Request
+## I am an ideas guy, how to a bless you with feature suggestions?
 If you would like to request a feature [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository describing the desired feature, why it should be done, and how much money I can expect from you to implement it.
+
+## Where is the code?
+Code for this bot is not current open source. The bot includes some data that WoTC would consider proprietary. Until I can generate names, encounters, loot, etc. in a way that WoTC would not sue about the code will remain private. If a day ever comes that I would not be sued about it I will still probably keep the code private.
+
+## Can I contribute to the bot?
+Not currently actively seeking contributions to this project. 
