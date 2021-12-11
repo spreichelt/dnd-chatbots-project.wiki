@@ -28,17 +28,15 @@ Would mean that all of the following invocations are equal:
 - `!exampleIntent alias2`
 
 # Commands
-|Command| Effect |
-|:--|:--|
-`!roll4` | Rolls initiative for ALL users __managed characters__
-`!roll4 name:[1]` | Rolls initiative for a users __managed character__ matching `[1]`
-`!roll4 roll:[1]` | Adds the users configured __main character__ to initiative using `[1]` as their roll.
-`!roll4 name:[1] roll:[2]` | Adds the users __managed character__ matching `[1]` to initiative using `[2]` as their roll.
+|Command| Effect | Notes
+|:--|:--|:--|
+`!roll4` | Rolls initiative for ALL users __managed characters__ |
+`!roll4 name:[1] roll:[2]` | Adds the users __managed character__ matching `[1]` to initiative using `[2]` as their roll. | Arguments are optional, if no name is provided uses __main character__ if no roll is provided uses configured modifier to roll.
 `!roll4 init`| Initializes a new tracker in the channel the command was invoked owned by the user who invokes it.
-`!roll4 start` | Begins an initialized tracker, indicating whose turn it is.
-`!roll4 end` | Ends the tracker.
-`!roll4 [next\|done\|endturn]` | Progresses to the next character.
-`!roll4 config` | Provides current configuration information for the user.
-`!roll4 config name:[1] mod:[2]` | Adds a __managed character__ to the users config with name `[1]` and initiative modifier `[2]`. <br> If this is a new config the added character is the users __main character__
-`!roll4 config edit:[1] name:[2]` | Edits the user's managed character named `[1]` to use the name specified in `[2]`. <br> NOTE: Can be combined with `mod:`
-`!roll4 config edit:[1] mod:[2]` | Edits the user's managed character named `[1]` to use the initiative modifier specified in `[2]`. <br> NOTE: Can be combined with `name:`
+`!roll4 start` | Begins an initialized tracker, indicating whose turn it is. | requires you to be the owner of the tracker
+`!roll4 end` | Ends the tracker. | requires you to be the owner of the tracker
+`!roll4 [next\|done\|endturn]` | Progresses to the next character. | requires that you own the character whose turn it is
+`!roll4 config` | Provides current configuration information for the user. | requires config
+`!roll4 config name:[1] mod:[2]` | Adds a __managed character__ to the users config with name `[1]` and initiative modifier `[2]`. | If this is a new config the added character is the users __main character__
+`!roll4 config edit:[1] mod:[2] name[3]` | Edits the user's managed character named `[1]` to use the values specified in `[2]` and/or `[3]`. | The mod and name arguments are optional
+`!roll4 add name:[1] mod:[2] roll:[3] hidden:[4]` | Adds an unmanaged character to the initiative named `[1]` using either `[2]` to roll or `[3]` as initiative | hidden is optional, default is true meaning the character will not be seen until their first turn. Only mod OR roll (not both) are allowed.
