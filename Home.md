@@ -24,7 +24,7 @@ is saying that the command expects a parameter called param and we are passing t
 ## How do I report a bug?
 If you find a bug feel free to [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository. Please include enough information to reproduce the bug.
 
-## I am an ideas guy, how to a bless you with feature suggestions?
+## I am an ideas guy, how can I bless you with feature suggestions?
 If you would like to request a feature [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository describing the desired feature, why it should be done, and how much money I can expect from you to implement it.
 
 ## Where is the code?
