@@ -28,8 +28,8 @@ Would mean that all of the following invocations are equal:
 - `!exampleIntent alias2`
 
 # Commands
-|<span style="display: inline-block; width:500px">Command</span>| Effect |
-|---|:--|
+|Command| Effect |
+|:--|:--|
 `!roll4` | Rolls initiative for ALL users __managed characters__
 `!roll4 name:[1]` | Rolls initiative for a users __managed character__ matching `[1]`
 `!roll4 roll:[1]` | Adds the users configured __main character__ to initiative using `[1]` as their roll.
@@ -39,6 +39,6 @@ Would mean that all of the following invocations are equal:
 `!roll4 end` | Ends the tracker.
 `!roll4 [next\|done\|endturn]` | Progresses to the next character.
 `!roll4 config` | Provides current configuration information for the user.
-`!roll4 config name:[1] mod:[2]` | Adds a __managed character__ to the users config with name `[1]` and initiative modifier `[2]`. If this is a new config the added character is the users __main character__
+`!roll4 config name:[1] mod:[2]` | Adds a __managed character__ to the users config with name `[1]` and initiative modifier `[2]`. <br> If this is a new config the added character is the users __main character__
 `!roll4 config edit:[1] name:[2]` | Edits the user's managed character named `[1]` to use the name specified in `[2]`. <br> NOTE: Can be combined with `mod:`
 `!roll4 config edit:[1] mod:[2]` | Edits the user's managed character named `[1]` to use the initiative modifier specified in `[2]`. <br> NOTE: Can be combined with `name:`
