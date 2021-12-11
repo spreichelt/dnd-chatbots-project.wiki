@@ -18,3 +18,9 @@ A parameter is a placeholder for an argument, and an argument is variable inform
 `!intent command param:text`
 
 is saying that the command expects a parameter called param and we are passing the string "text" to that parameter. Parameters may require specific types (e.g. a positive integer, a decimal value, true/false, etc) that will be described in this wiki for the specific parameter. Parameters by default accept only one argument, the next word encountered. If you need to pass text with spaces as an argument it must be encased in quotes, e.g. `!intent command param:"some argument with spaces"`.
+
+## Bug Reporting
+If you find a bug feel free to [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository. Please include enough information to reproduce the bug.
+
+## Feature Request
+If you would like to request a feature [create an issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue) in this repository describing the desired feature, why it should be done, and how much money I can expect from you to implement it.
