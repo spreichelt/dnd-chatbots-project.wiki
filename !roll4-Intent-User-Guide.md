@@ -71,5 +71,24 @@ With no optional arguments the `config` command displays information about the u
 - `!roll4 config edit:MyCharacter name:"My Character"` Character named MyCharacter now called My Character
 - `!roll4 config edit:"My Character" name:"My Character 2" mod:3` Character named My Character now called My Character 2 and initiative modifier set to 3.
 - `!roll4 config edit:"My Character 2" mod:1` Character named My Character 2 has initiative modifier set to 3.
- 
 
+# `add`
+Used to add an un-managed character to initiative order. Used primarily by the DM.
+
+### Effect
+Adds a character to the initiative order according to optional arguments.
+
+### Required Arguments
+- `name` : The name to use for the character
+- `mod` OR `roll` : Only one can be specified, and one is required. Use `roll` to specify a rolled initiative outside of bot use `mod` to have to bot roll 1d20 + mod argument.
+
+### Optional Arguments
+- `hidden` : Specify true/false (defaults to true). Characters added with hidden=true do not display in the initiative order until their first turn. Confirmation of the hidden characters roll and name are sent via private message to the user invoking this command.
+
+### Possible Errors
+- Required arguments not passed
+- Character with provided name already exists, not if a configured character rolls initiative AFTER a character added in this way their character takes priority and deletes the un-managed character from the initiative.
+
+### Examples
+- `!roll4 add name:Kobolds-A mod:3` Adds a character named Kobolds-A to the initiative tracker without displaying them.
+- `!roll4 add name:SomeAllyOfPlayers mod:3 hidden:false` Adds a character named SomeAllyOfPlayers to the initiative tracker, displaying them immediatly.
